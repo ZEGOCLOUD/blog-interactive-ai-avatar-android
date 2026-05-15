@@ -1,0 +1,9 @@
+node_modules/
+.next/
+build/
+.gradle/
+*.log
+.env
+local.properties
+midscene_run/
+.DS_Store
